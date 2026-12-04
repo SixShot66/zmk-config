@@ -1,15 +1,14 @@
-if SHIELD_MY_KEYBOARD_LEFT
+if SHIELD_CUSTOM6X6_LEFT
 
-# Name must be less than 16 characters long!
 config ZMK_KEYBOARD_NAME
-    default "CalBoard"
+    default "Custom 6x6"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
 endif
 
-if SHIELD_custom_6x6_left || SHIELD_custom_6x6_right
+if SHIELD_CUSTOM6X6_LEFT || SHIELD_CUSTOM6X6_RIGHT
 
 config ZMK_SPLIT
     default y
