@@ -1,7 +1,17 @@
-# No whitespace after the comma or in your part name!
-config SHIELD_MY_KEYBOARD_LEFT
-    def_bool $(shields_list_contains,custom_6x6_left)
+if SHIELD_MY_KEYBOARD_LEFT
 
-# No whitespace after the comma or in your part name!
-config SHIELD_MY_KEYBOARD_RIGHT
-    def_bool $(shields_list_contains,custom_6x6_right)
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "CalBoard"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_MY_KEYBOARD_LEFT || SHIELD_MY_KEYBOARD_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
