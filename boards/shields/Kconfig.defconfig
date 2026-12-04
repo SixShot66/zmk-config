@@ -1,6 +1,7 @@
-if SHIELD_CUSTOM6X6
+# No whitespace after the comma or in your part name!
+config SHIELD_MY_KEYBOARD_LEFT
+    def_bool $(shields_list_contains,custom_6x6_left)
 
-config ZMK_KEYBOARD_NAME
-    default "Custom 6x6"
-
-endif
+# No whitespace after the comma or in your part name!
+config SHIELD_MY_KEYBOARD_RIGHT
+    def_bool $(shields_list_contains,custom_6x6_right)
