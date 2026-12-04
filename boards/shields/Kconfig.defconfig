@@ -1,0 +1,6 @@
+if SHIELD_CUSTOM6X6
+
+config ZMK_KEYBOARD_NAME
+    default "Custom 6x6"
+
+endif
