@@ -1,7 +1,5 @@
-# No whitespace after the comma or in your part name!
-config SHIELD_MY_KEYBOARD_LEFT
+config SHIELD_CUSTOM6X6_LEFT
     def_bool $(shields_list_contains,custom6x6_left)
 
-# No whitespace after the comma or in your part name!
-config SHIELD_MY_KEYBOARD_RIGHT
+config SHIELD_CUSTOM6X6_RIGHT
     def_bool $(shields_list_contains,custom6x6_right)
